@@ -3,20 +3,28 @@
   "repository": "aidilazharo/tech-cockpit-destination",
   "branch": "main",
   "history_complete": true,
-  "scope": "main and tagged release history; generated ledger commits excluded",
+  "scope": "All commits reachable from main or commit tags; self-generated ledger commits excluded; unmerged untagged branches excluded.",
+  "total_commit_count": 1,
   "releases": [],
   "unreleased": {
     "commit_count": 1,
     "commits": [
       {
         "sha": "541d8a2eb71e748d075e12f40d9e6cbf6e3d9349",
-        "date": "2026-12-13T13:38:44Z",
+        "date": "2026-12-13T21:38:44+08:00",
         "subject": "Initial commit"
       }
     ],
     "changes": [
       "Initial commit"
-    ]
+    ],
+    "changes_by_category": {
+      "Updates": [
+        "Initial commit"
+      ]
+    }
   },
-  "draft_releases": []
+  "draft_releases": [],
+  "unresolved_releases": [],
+  "noncommit_tags": []
 }
